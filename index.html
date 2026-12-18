@@ -312,7 +312,7 @@ a{color:inherit}
  <h1 class="t">공적 지원을 받기 어렵다고 본 한국 응답자 중 74%는 자신이 대상인지 확신하지 못했습니다.</h1>
  <div class="why">
   <p>받기 어렵다고 본 이유를 물은 결과입니다.</p>
-  <p>Findy는 개인정보를 적게 묻고도 이 판단을 돕고자 합니다.</p>
+  <p>대상인지 모르면 묻는 대로 다 적게 됩니다. Findy는 개인정보를 적게 묻고 이 판단을 돕습니다.</p>
  </div>
  <div class="chart">
   <div class="row kr"><div class="n">한국</div><div class="track"><div class="bar"></div><div class="v">74.0%</div></div></div>
@@ -335,7 +335,7 @@ a{color:inherit}
  <div class="mid">
   <span class="fl" data-bird></span>
   <div class="cnt"><s>1건</s><em>→</em>13건</div>
-  <p>공개한 공고 수<br>중간평가 1건, 12월 17일 검수 13건</p>
+  <p>사람이 원문과 대조해 공개한 실제 공고<br>해커톤·중간평가 1건, 12월 17일 13건</p>
  </div>
  <div class="pane new box">
   <h2><small>제출판</small>태어난 해를 먼저 묻습니다</h2>
@@ -356,7 +356,7 @@ a{color:inherit}
  <ol class="cue" id="cue">
   <li data-a="0" data-b="10"><b>0~10초</b><span>현재 화면은 태어난 해만 묻습니다</span></li>
   <li data-a="10" data-b="25"><b>10~25초</b><span>2009 입력, 서울청년정책네트워크 <i class="chip r" style="font-style:normal">미충족</i></span></li>
-  <li data-a="25" data-b="45"><b>25~45초</b><span>2008로 수정, 같은 공고 <i class="chip a" style="font-style:normal">추가 확인 필요</i></span></li>
+  <li data-a="25" data-b="45"><b>25~45초</b><span>2008로 수정, 같은 공고 <i class="chip a" style="font-style:normal">확인 필요</i></span></li>
   <li data-a="45" data-b="55"><b>45~55초</b><span>조건별 이유를 확인합니다</span></li>
   <li data-a="55" data-b="62"><b>55~62초</b><span>출생연도를 링크에 넣지 않고 서울시 공식 포털로 연결합니다</span></li>
   <li data-a="62" data-b="71"><b>62~70초</b><span>내 답변을 직접 지웁니다</span></li>
@@ -382,9 +382,9 @@ a{color:inherit}
  <h1 class="t">공고 규칙은 AWS에서 받고, 답변은 내 브라우저에서 대조합니다.</h1>
  <div class="side aws box">
   <h2>AWS <span>공개 공고만 다룹니다</span></h2>
-  <div class="grp"><div class="k">미리 해 두는 일</div>
-   <div class="flow"><div class="node">공개 공고문</div><i class="ar"></i><div class="node">AI가 규칙 초안 작성</div><i class="ar"></i><div class="node">사람이 원문과 대조해 승인</div></div></div>
-  <div class="grp"><div class="k">접속할 때 하는 일, 조회 전용</div>
+  <div class="grp"><div class="k">미리 해 두는 일: AWS 밖 로컬 변환 도구에서</div>
+   <div class="flow"><div class="node">공개 공고문</div><i class="ar"></i><div class="node">AI가 규칙 초안 작성<small>교육용 Bedrock Haiku</small></div><i class="ar"></i><div class="node">사람이 원문과 대조해 승인</div></div></div>
+  <div class="grp"><div class="k">접속할 때 하는 일: 규칙 조회뿐이라 상시 서버 없이 구성</div>
    <div class="flow"><div class="node">DynamoDB<small>승인된 공개 규칙 13건</small></div><i class="ar"></i><div class="node">Lambda</div><i class="ar"></i><div class="node key">API Gateway<small>GET /rules</small></div></div></div>
   <div class="grp"><div class="k">웹 화면 파일</div>
    <div class="flow"><div class="node" style="flex:0 0 226px;min-height:66px">S3 정적 웹</div><p class="m" style="font-size:22px;margin-left:14px">화면 파일만 내려보냅니다.</p></div></div>
@@ -412,7 +412,7 @@ a{color:inherit}
 </section>
 <section class="slide" id="s7">
  <h1 class="t">AI가 정리한 규칙은 기준안과 93.28% 같은 판정을 냈습니다.</h1>
- <p class="sub">AI 변환 연구. 별도 공고 10건 × 합성 프로필 1,024개 = 판정 10,240건</p>
+ <p class="sub">AI 변환 연구. 별도 공고 10건 × 합성 프로필 1,024개 = 판정 10,240건. 기준안은 팀이 만든 정답 후보이며 기관 확인은 받지 않았습니다.</p>
  <div class="bar"><div class="ok">일치 9,552건 <span>93.28%</span></div><div class="no"></div></div>
  <p class="call">조건이 있는 공고 4건만 보면, 기준안에서 충족인 880건 중 192건(21.82%)만 찾고,<br><b>688건</b>은 확인 필요로 남겼습니다. 예외 해석은 더 개선해야 합니다.</p>
  <div class="facts">
@@ -420,12 +420,12 @@ a{color:inherit}
   <div class="f soft"><div class="k">기준안 대비 잘못된 미충족</div><div class="n">0<small>건</small></div></div>
   <div class="f soft"><div class="k">확인 필요로 답한 비율</div><div class="n">32.97%<small>3,376건</small></div></div>
  </div>
- <p class="note"><b>초기 변환기와 비교(공고 20건, 같은 설정)</b> 판정 일치율 50.95% → 71.99%, 잘못된 충족 528건 → 0건, 확인 필요 15.99% → 48.62%<br>초기 평가의 58.4%는 규칙 정밀도라서 판정 일치율과 직접 비교할 수 없습니다.</p>
+ <p class="note"><b>초기 변환기와 비교(공고 20건, 같은 설정)</b> 판정 일치율 50.95% → 71.99%, 잘못된 충족 528건 → 0건, 확인 필요 15.99% → 48.62%<br>초기 평가의 58.4%는 규칙 정밀도입니다. 같은 방식으로 다시 채점하면 61.18%지만 출력 길이와 실행 날짜가 달라 개선으로 단정하지 않습니다.</p>
  <p class="src">초기 평가 github.com/mindsurf0176/findy/issues/17, 20건 비교 docs/accuracy-2026-12-14.md, 후속 평가 docs/final-validation-2026-12-15.md</p>
 </section>
 <section class="slide" id="s8">
  <h1 class="t">운영 화면은 143건 모두 기대한 판정을 냈습니다.</h1>
- <p class="sub">운영판 시험. 공개 공고 13건 × 합성 출생연도 11개 = 판정 143건</p>
+ <p class="sub">12월 17일 운영판 시험. 공개 공고 13건 × 합성 출생연도 11개 = 판정 143건</p>
  <div class="waf" id="waf"></div>
  <p class="wcap">한 칸이 판정 1건입니다. 종류별로 모아 놓았습니다.</p>
  <div class="lg">
@@ -439,7 +439,7 @@ a{color:inherit}
 <section class="slide" id="s9">
  <h1 class="t">점검한 요청, 저장소, 로그에서 시험용 입력 표식이 발견되지 않았습니다.</h1>
  <div class="left">
-  <div class="fact soft"><div class="n">57<small>개 점검 통과</small></div><p>12월 18일 새 운영 화면, 브라우저 보안·동작 점검. 양성 대조 2개 포함</p></div>
+  <div class="fact soft"><div class="n">57<small>개 점검 통과</small></div><p>12월 18일 새 운영 화면, 브라우저 보안·동작 점검. 표식을 일부러 넣어 잡아내는지 본 2개 포함</p></div>
   <div class="fact soft"><div class="n">13<small>건 모두 일치</small></div><div class="eq"><span>승인본</span>=<span>AWS DB</span>=<span>API 공개 규칙</span></div><p>DB 대조는 12월 17일</p></div>
  </div>
  <div class="tb box">
@@ -448,7 +448,7 @@ a{color:inherit}
   <div class="tr"><b>브라우저 저장소</b><span class="d">두 탭의 저장소와 쿠키</span><span class="z">0<small>건</small></span></div>
   <div class="tr"><b>앱 로그 9건</b><span class="d">12월 17일 관측한 앱 로그</span><span class="z">0<small>건</small></span></div>
  </div>
- <p class="oos">시험 범위 밖: 외부 신청 사이트에 들어간 뒤의 처리</p>
+ <p class="oos">공식 링크 13건의 주소와 보안 속성도 확인했습니다. 시험 범위 밖: 외부 신청 사이트에 들어간 뒤의 처리</p>
  <p class="src">12월 18일 브라우저 재검증(팀 내부 공유), 12월 17일 운영 검증 보고서 github.com/mindsurf0176/findy/issues/73</p>
 </section>
 <section class="slide" id="s10">
@@ -474,7 +474,7 @@ a{color:inherit}
   <li><b>7장</b><span>초기 평가, 20건 비교, 후속 평가<a href="https://github.com/mindsurf0176/findy/issues/17#issuecomment-7364625195">https://github.com/mindsurf0176/findy/issues/17#issuecomment-7364625195</a><a href="https://github.com/mindsurf0176/findy/blob/a26d04b/docs/accuracy-2026-12-14.md">https://github.com/mindsurf0176/findy/blob/a26d04b/docs/accuracy-2026-12-14.md</a><a href="https://github.com/mindsurf0176/findy/blob/de5eb17/docs/final-validation-2026-12-15.md">https://github.com/mindsurf0176/findy/blob/de5eb17/docs/final-validation-2026-12-15.md</a></span></li>
   <li><b>8~9장</b><span>12월 17일 운영 검증 보고서, 12월 18일 브라우저 재검증(팀 내부 공유)<a href="https://github.com/mindsurf0176/findy/issues/73#issuecomment-7792955621">https://github.com/mindsurf0176/findy/issues/73#issuecomment-7792955621</a></span></li>
   <li><b>공고</b><span>온통청년 청년정책 자료와 각 기관의 공개 공고문<a href="https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch">https://www.youthcenter.go.kr/youthPolicy/ythPlcyTotalSearch</a></span></li>
-  <li><b>코드</b><span>React, Vite, Ajv(MIT), AWS SDK for JavaScript(Apache-2.0)</span></li>
+  <li><b>코드</b><span>React(MIT), Vite(MIT), Ajv(MIT), AWS SDK for JavaScript(Apache-2.0)</span></li>
   <li><b>글꼴</b><span>Findy Sans. Pretendard를 한글 2,350자와 라틴으로 줄인 글꼴, SIL Open Font License 1.1</span></li>
   <li><b>그림</b><span>새, 봉투, 로고는 Findy 앱(apps/web)의 그림을 그대로 썼습니다. 그 밖의 도형은 이 자료에서 직접 그렸습니다.</span></li>
  </ol>
